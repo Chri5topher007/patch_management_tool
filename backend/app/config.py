@@ -9,11 +9,11 @@ class Settings(BaseSettings):
     ENVIRONMENT: str = "development"
     DEBUG: bool = True
 
-    # Database
-    DATABASE_URL: str = "postgresql+asyncpg://pmt_user:pmt_pass@localhost:5432/patch_mgmt"
-    DATABASE_URL_SYNC: str = "postgresql://pmt_user:pmt_pass@localhost:5432/patch_mgmt"
+    # Database (defaults to SQLite for local dev, override with PostgreSQL URL in .env)
+    DATABASE_URL: str = "sqlite+aiosqlite:///./pmt.db"
+    DATABASE_URL_SYNC: str = "sqlite:///./pmt.db"
 
-    # Redis
+    # Redis (optional — only needed for Celery background tasks)
     REDIS_URL: str = "redis://localhost:6379/0"
 
     # Security
