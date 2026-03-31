@@ -1,0 +1,38 @@
+# Environment
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+dist/
+.next/
+*.log
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+
+# Docker
+postgres_data/
+
+# Alembic
+alembic/versions/*.py
+
+# Reports
+*.csv
+*.pdf
